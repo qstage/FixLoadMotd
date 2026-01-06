@@ -6,7 +6,7 @@ Fix load MOTD & server website button in tab using a configurable ConVar or motd
 
 ## 🚀 Installation
 1. Install [CounterStrike Sharp](https://github.com/roflmuffin/CounterStrikeSharp) and [Metamod:Source](https://www.sourcemm.net/downloads.php/?branch=master)
-2. Download [FixLoadMotd.zip](https://github.com/wiruwiru/FixLoadMotd/releases/latest) from releases
+2. Download [FixLoadMotd.zip](https://github.com/qstage/FixLoadMotd/releases/latest) from releases
 3. Extract and upload to your game server: `game/csgo/addons/counterstrikesharp/plugins/FixLoadMotd/`
 
 ## ⚙️ Configuration
